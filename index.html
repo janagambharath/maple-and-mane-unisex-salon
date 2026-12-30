@@ -78,19 +78,25 @@ nav a:hover{opacity:1;color:#ffe2b8}
 .hero-tag b{font-family:Marcellus,serif;font-weight:400;font-size:24px;display:block;color:var(--gold)}
 .hero-tag span{font-size:13.5px;line-height:1.4;display:block;opacity:.9}
 @media(max-width:820px){
-  .hero{padding:12px 0 40px}
-  .hero-grid{display:flex;flex-direction:column;gap:0}
-  .hero-photo{order:-1}
-  .hero-text{background:var(--paper);border-radius:20px;padding:18px 4px 0;margin-top:-40px;position:relative;z-index:2}
-  .hero h1{font-size:33px;line-height:1.06}
-  .hero .sub{font-size:15.5px;line-height:1.45;margin-top:10px}
-  .hero .eyebrow{margin-bottom:7px;font-size:11px}
-  .proofline{margin:12px 0 16px;gap:6px 14px;font-size:15px}
-  .hero-photo .arch img{height:clamp(215px,33svh,310px);object-position:50% 32%}
-  .hero-photo::after{inset:12px -10px -12px 12px}
+  .hero{padding:14px 0 44px}
+  .hero-grid{display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .hero-photo{order:-1;width:100%}
+  .hero-photo .arch{border-radius:999px 999px 20px 20px}
+  .hero-photo .arch img{width:100%;height:54svh;min-height:54svh;object-position:38% 22%}
+  .hero-photo::after{inset:14px -12px -14px 14px;border-radius:999px 999px 20px 20px}
   .hero-tag{display:none}
-  .hero-tag b{font-size:20px}
-  .cta-row .btn{flex:1;justify-content:center;padding:12px 10px}
+  .hero-text{background:var(--paper);border-radius:22px;padding:18px 16px 2px;margin-top:-118px;position:relative;z-index:2;box-shadow:0 -12px 32px rgba(36,17,9,.14)}
+  .hero h1{font-size:30px;line-height:1.05}
+  .hero .sub{font-size:14.5px;line-height:1.42;margin-top:8px}
+  .hero .eyebrow{margin-bottom:6px;font-size:10.5px}
+  .proofline{margin:10px 0 12px;gap:6px 9px;font-size:14.5px;flex-wrap:nowrap;white-space:nowrap}
+  .proofline .stars{font-size:15px;letter-spacing:1px}
+  .proofline small{font-size:12.5px}
+  .proofline .pf-extra{display:none}
+  .cta-row{gap:10px;flex-wrap:nowrap}
+  .cta-row .btn{justify-content:center;padding:11px 8px;font-size:14.5px;min-height:50px;white-space:nowrap}
+  .cta-row .btn-wa{flex:1.45}
+  .cta-row .btn-ghost{flex:1}
 }
 
 /* proof strip */
@@ -232,7 +238,7 @@ footer a{color:var(--gold);font-weight:700;text-decoration:none;padding:6px 4px;
       <p class="sub">A women-owned unisex salon and studio for haircuts, colour, keratin, skin, makeup and henna — for her and for him.</p>
       <div class="proofline">
         <span class="stars" aria-hidden="true">★★★★★</span>
-        <span>5.0 on Google</span><small>101 reviews · 99 five-star</small>
+        <span>5.0 on Google</span><small>101 reviews<span class="pf-extra"> · 99 five-star</span></small>
       </div>
       <div class="cta-row">
         <a class="btn btn-wa" href="https://wa.me/917674857555?text=Namaste%20Maple%20%26%20Mane%2C%20I%20want%20to%20book%20an%20appointment." target="_blank" rel="noopener">
